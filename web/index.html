@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+<meta charset="utf-8">
+<title>KD-Notepad</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="pad" class="pad hidden">
+    <div class="rings"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="paper">
+        <div class="meta"><span id="date"></span><span id="pages"></span></div>
+        <input id="title" class="title" spellcheck="false" autocomplete="off">
+        <textarea id="text" class="text" spellcheck="false"></textarea>
+        <div id="readTitle" class="title read"></div>
+        <div id="readText" class="text read"></div>
+        <div class="foot">
+            <label class="sign-opt" id="signOpt"><input type="checkbox" id="sign"> <span data-l="sign">Skriv under</span></label>
+            <span class="signature" id="signature"></span>
+            <span class="count" id="count"></span>
+        </div>
+    </div>
+    <div class="actions" id="actions">
+        <button class="ghost" id="cancel" data-l="close">Luk</button>
+        <button class="main" id="tear" data-l="tear">Riv siden af</button>
+    </div>
+    <div class="actions" id="readActions">
+        <button class="ghost" id="closeRead" data-l="close">Luk</button>
+    </div>
+</div>
+<script src="locales/da.js"></script>
+<script src="locales/en.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

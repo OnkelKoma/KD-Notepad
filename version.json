@@ -1,1 +1,9 @@
-{"version":"1.0.0","changelog":["First release: write notes on a notepad and tear them off as real items, with signatures and pages"]}
+{
+  "version": "1.0.1",
+  "critical": false,
+  "changelog": [
+    "1.0.1: Indbygget opdateringstjek: serverkonsollen og admins får besked, når en ny version er ude",
+    "First release: write notes on a notepad and tear them off as real items, with signatures and pages"
+  ],
+  "download": "https://komadev.dk"
+}
